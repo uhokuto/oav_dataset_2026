@@ -1,0 +1,34 @@
+﻿cluster,structure_category,score_sum,n_features,top_aroma_primary,top_aroma_primary_score,top_aroma_secondary,top_aroma_secondary_score,features_in_category,share_in_cluster_topn
+0,acid,5.35081508105703,11,sour,5.35081508105703,sharp,5.35081508105703,"octadecanoic acid | hexadecanoic acid | 5,8,11,14,17-eicosapentaenoic acid | docosahexaenoic acid | 2-hydroxy-3-(4-methoxyphenyl)propanoic acid | biotin | 4-hydroxy-3-methoxybenzoic acid | 4-hydroxy-3,5-dimethoxybenzoic acid | 3-hydroxybutanoic acid | folic acid | pantothenic acid",0.3851416801731553
+0,other,4.026495204846877,10,neutral,4.026495204846877,unclear,4.026495204846877,"choline (CL) | 1,3-dichlorobenzene | thiamine (HCl) | undecane | 1,4-dichlorobenzene | decane | 1-octene | heptane | propylbenzene | butylbenzene",0.2898196078376776
+0,alcohol,1.9877921545203971,4,fresh,1.9877921545203971,mild,1.9877921545203971,pyridoxine | inositol | lutein | 1-undecanol,0.1430775683011951
+0,ketone,1.6298153102789104,3,buttery,1.6298153102789104,creamy,1.6298153102789104,4-hydroxy-3-hexanone | riboflavin | 3-hexanone,0.11731106335462273
+0,sulfur,0.8981905689451912,2,sulfurous,0.8981905689451912,savory,0.8981905689451912,dimethyl sulfide | hydrogen sulfide,0.06465008033334917
+1,acid,3.725974915258818,6,sour,3.7259749152588184,sharp,3.7259749152588184,benzoic acid | 2-oxopropanoic acid | hydroxyacetic acid | tartaric acid | malic acid | citric acid,0.2506482260611195
+1,aldehyde,3.074990978110285,7,green,3.074990978110285,fresh,3.074990978110285,acetaldehyde | 2-methylbutanal | 5-methyl-2-phenyl-2-hexenal | 2-methylpropanal | 3-methylbutanal | decanal | benzaldehyde,0.20685620578413136
+1,pyrazine,2.300726191567829,6,roasted,2.300726191567829,nutty,2.300726191567829,"2,3-dimethylpyrazine | 3(or 2)-ethyl-2(or 3),5-dimethylpyrazine | 3-isopentyl-2,5-dimethylpyrazine | isobutyl-dimethylpyrazine | tetramethylpyrazine | trimethylpyrazine",0.15477102011803914
+1,ketone,1.9741879516071603,4,buttery,1.9741879516071605,creamy,1.9741879516071605,acetone | 2-butanone | 2-acetylpyrrole | 4-hydroxy-3-hexanone,0.13280462677167476
+1,alcohol,1.1337358682245187,3,fresh,1.1337358682245187,mild,1.1337358682245187,2-phenylethanol | 2-(4-hydroxyphenyl)ethylamine | 1-pentanol,0.07626698801127045
+1,terpene,1.0691578668388448,1,citrus,1.0691578668388448,fresh,1.0691578668388448,limonene,0.0719227930400149
+1,ester,0.8851585111267886,1,fruity,0.8851585111267886,sweet,0.8851585111267886,citronellyl acetate,0.05954506287421419
+1,other,0.7014229356595836,2,neutral,0.7014229356595836,unclear,0.7014229356595836,histamine | indole,0.04718507733953571
+2,ketone,6.002293828007594,9,buttery,6.002293828007594,creamy,6.002293828007594,"cyclotene | 1-hydroxy-2-butanone | 2-cyclohexen-1-one | 1-(2,6,6-Trimethylcyclohexa-1,3-dienyl)-2-buten-1-one | 1,2-cyclohexanedione | 2,3-dimethyl-2-cyclopenten-1-one | 2-cyclopentene-1,4-dione | 2-methyl-2-cyclopenten-1-one | cyclohexanone",0.2927681796381404
+2,acid,4.376556335340516,6,sour,4.376556335340517,sharp,4.376556335340517,"octadecanoic acid | hexadecanoic acid | biotin | 5,8,11,14,17-eicosapentaenoic acid | docosahexaenoic acid | 4-methoxybenzoic acid",0.2134711275550359
+2,furan,3.448110389836981,5,caramel,3.448110389836981,sweet,3.448110389836981,"2,5-furandicarbaldehyde | 2-(hydroxyacetyl)furan | 3-furancarbaldehyde | 2(5H)-furanone | 4-(2-furyl)-3-buten-2-one",0.16818520234938664
+2,aldehyde,2.503365415154688,4,green,2.503365415154688,fresh,2.503365415154688,"4-ethylbenzaldehyde | (E)-2-butenal | (E)-2-decenal | (E,Z)-2,4-decadienal",0.12210427489305317
+2,alcohol,1.5461365824443427,2,fresh,1.5461365824443427,mild,1.5461365824443427,pyridoxine | inositol,0.07541443416215131
+2,other,0.7845694827181953,1,neutral,0.7845694827181953,unclear,0.7845694827181953,choline (CL),0.03826819976443727
+2,sulfur,0.7135558279578971,1,sulfurous,0.7135558279578971,savory,0.7135558279578971,2-phenylthiophene,0.03480443423922887
+2,lactone,0.5942566059797364,1,milky,0.5942566059797364,creamy,0.5942566059797364,5-methyl-2(3H)-furanone,0.028985489507163623
+2,ester,0.5330209860611441,1,fruity,0.5330209860611441,sweet,0.5330209860611441,methyl octanoate,0.02599865789140277
+3,acid,8.129509209432078,14,sour,8.129509209432078,sharp,8.129509209432078,"pentanoic acid | (Z,Z)-9,12-octadecadienoic acid | (Z,Z,Z)-9,12,15-octadecatrienoic acid | (Z)-9-octadecenoic acid | dodecanoic acid | tetradecanoic acid | 3-methylbutanoic acid | formic acid | propanoic acid | decanoic acid | 4-hydroxy-3,5-dimethoxybenzoic acid | nonanedioic acid | 3,5-dimethoxybenzoic acid | (4-hydroxyphenyl)acetic acid",0.42980717752852055
+3,aldehyde,3.6487785991991832,4,green,3.6487785991991832,fresh,3.6487785991991832,2-undecenal | 2-nonenal | 2-dodecenal | 2-decenal,0.19291093604134416
+3,sulfur,3.394217143872241,5,sulfurous,3.394217143872241,savory,3.394217143872241,carbon disulfide | dimethyl sulfoxide | dimethyl sulfone | methanethiol | dimethyl sulfide,0.17945227109577985
+3,ketone,3.301595096629528,5,buttery,3.301595096629528,creamy,3.301595096629528,2-octanone | 2-nonanone | 2-undecanone | 2-hexanone | kaempferol,0.17455534316609433
+3,furan,0.44021696199373694,2,caramel,0.44021696199373694,sweet,0.44021696199373694,"furfuryl alcohol -methanol, 2-furanmethanol) | 5-(hydroxymethyl)furfural",0.023274272168261195
+4,other,8.636142803385086,11,neutral,8.636142803385086,unclear,8.636142803385086,"propylbenzene | 1,4-dichlorobenzene | butylbenzene | decane | heptane | 1-octene | undecane | thiamine (HCl) | indane | choline (CL) | indole",0.3964549229476651
+4,acid,6.5108007666298,9,sour,6.510800766629799,sharp,6.510800766629799,"folic acid | biotin | 3-hydroxybutanoic acid | pantothenic acid | docosahexaenoic acid | 5,8,11,14,17-eicosapentaenoic acid | octadecanoic acid | hexadecanoic acid | (Z,Z)-9,12-octadecadienoic acid",0.2988879497511383
+4,alcohol,3.1433729205468035,4,fresh,3.1433729205468035,mild,3.1433729205468035,1-undecanol | lutein | inositol | pyridoxine,0.14430118831785507
+4,ketone,1.9786666192939202,3,buttery,1.9786666192939202,creamy,1.9786666192939202,3-hexanone | riboflavin | 2-undecanone,0.09083362097530491
+4,sulfur,1.2297299763349412,2,sulfurous,1.2297299763349412,savory,1.2297299763349412,hydrogen sulfide | methanethiol,0.05645257542791052
+4,aldehyde,0.2847036492477918,1,green,0.2847036492477918,fresh,0.2847036492477918,2-decenal,0.013069742580126184

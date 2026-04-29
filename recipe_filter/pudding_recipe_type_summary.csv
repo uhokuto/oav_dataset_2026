@@ -1,0 +1,6 @@
+﻿recipe_type,recipes,mean_score,median_tsukurepo
+blacklist_non_pudding,9158,-10.804214894081678,0.0
+core_pudding,5063,13.02942919217855,0.0
+other_pudding_like,1255,7.6247011952191235,0.0
+hybrid_pudding,65,10.076923076923077,1.0
+hybrid_noncore,21,2.4285714285714284,0.0

@@ -1,0 +1,2 @@
+﻿n_clusters,n_features,has_raw_feature_columns,weight_source,weight_shape
+5,200,1,pi.weight,"(5, 200)"
